@@ -8,7 +8,7 @@
 
 ## Скачать
 
-[Releases → v1.0b](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.0b-Installer.zip**.
+[Releases → v1.0b](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/tag/v1.0b): файл **CinemaStudio-1.0b-Installer.zip**.
 
 Не связано с GSC Game World, командой Anomaly и командой G.A.M.M.A. и не одобрено ими.
 
@@ -76,7 +76,7 @@ This is a beta (1.0b).
 
 ## Download
 
-[Releases → v1.0b](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.0b-Installer.zip**.
+[Releases → v1.0b](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/tag/v1.0b): **CinemaStudio-1.0b-Installer.zip**.
 
 Not affiliated with or endorsed by GSC Game World, the Anomaly team or the G.A.M.M.A. team.
 
