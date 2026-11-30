@@ -51,6 +51,8 @@
 2. Откройте оверлей: клавиша действия «Редактор» в настройках управления (в GAMMA по умолчанию **F11**, в настройках продублируйте во второй слот удобную клавишу. У меня стояла **F8**).
 3. В меню оверлея выберите **Mods → Cinema Studio**.
 
+Интерфейс студии открывается на русском. Английский включается в верхнем меню: **«Настройки» → English**, выбор запоминается. Английский перевод интерфейса сделан с помощью нейросети и местами может быть неточным.
+
 Если снимаете в отдельном сохранении, в меню «Сцена» есть пункт **«Сделать текущее сохранение «Киностудией»»**. Он прячет массовку, замораживает время и отключает переходы между локациями. Отметка записывается в сохранение навсегда, поэтому сохраняйтесь в отдельный слот.
 
 Сцены хранятся в `Anomaly\appdata\cinema`.
@@ -126,6 +128,8 @@ Install log: `GAMMA\cinema_studio_installer.log`.
 1. Start the game through Mod Organizer and load a save.
 2. Open the overlay: the «Editor» action key in the controls settings (**F11** by default in GAMMA).
 3. In the overlay menu choose **Mods → Cinema Studio**.
+
+The studio UI starts in Russian. Switch to English in the top menu: **«Настройки» (Settings) → English** — it remembers your choice. The English translation was made with the help of AI and may be inaccurate in places.
 
 To film in a separate save, the «Scene» menu has **«Turn the current save into Cinema Studio»**. It hides the extras, freezes time and disables level transitions. The mark is written into the save for good, so use a separate save slot.
 
