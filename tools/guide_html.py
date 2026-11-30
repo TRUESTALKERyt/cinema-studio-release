@@ -30,7 +30,16 @@ th { background: var(--code); }
 blockquote { border-left: 3px solid var(--acc); padding: 6px 14px; color: var(--mute); background: #faf8f4; }
 img { display: block; max-width: 100%; margin: 10px auto 16px; border: 1px solid var(--line); border-radius: 6px; page-break-inside: avoid; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
-@media print { body { font-size: 12px; } main { padding: 0; max-width: none; } h2 { page-break-before: always; border-top: 0; } h2:first-of-type { page-break-before: avoid; } a { color: var(--fg); } }
+@page { margin: 14mm 14mm 16mm; }
+@media print {
+  /* 30.11.2026: no forced page per section and no huge unsplittable blocks — they left half-empty pages */
+  body { font-size: 12px; } main { padding: 0; max-width: none; }
+  h2 { break-before: auto; margin-top: 22px; } h2, h3 { break-after: avoid; }
+  img { max-height: 115mm; width: auto; break-inside: avoid; }
+  table { break-inside: auto; } tr { break-inside: avoid; }
+  p, li { orphans: 2; widows: 2; }
+  a { color: var(--fg); }
+}
 """
 
 
