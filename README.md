@@ -3,17 +3,20 @@
 **Русский** · [English](#english)
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=6HtkkE6ZUx4"><img src="images/logo.png" alt="S.T.A.L.K.E.R. Cinema Studio" width="70%"></a>
+  <a href="https://www.youtube.com/watch?v=6HtkkE6ZUx4"><img src="images/logo.jpg" alt="S.T.A.L.K.E.R. Cinema Studio" width="100%"></a>
 </p>
 <p align="center"><a href="https://www.youtube.com/watch?v=6HtkkE6ZUx4"><b>▶ Трейлер на YouTube · Watch the trailer</b></a></p>
 <p align="center">
-  <img src="images/1_mi24_lightning.jpg" alt="Mi-24 and lightning" width="100%">
+  <img src="images/ui_scene.jpg" alt="Scene layout" width="100%">
 </p>
 <p align="center">
-  <img src="images/2_mi24_firing.jpg" alt="Mi-24" width="49%">
-  <img src="images/3_battle_fire.jpg" alt="Battle" width="49%">
+  <img src="images/ui_npc.jpg" alt="NPC properties" width="49%">
+  <img src="images/ui_props.jpg" alt="Directing NPCs" width="49%">
 </p>
-<p align="center"><sub>Всё снято в игре в Киностудии · Everything was shot in-game with Cinema Studio</sub></p>
+<p align="center">
+  <img src="images/ui_camera_path.jpg" alt="Camera flythrough" width="100%">
+</p>
+<p align="center"><sub>Интерфейс Киностудии в игре · Cinema Studio in-game interface</sub></p>
 
 ## Скачать
 
