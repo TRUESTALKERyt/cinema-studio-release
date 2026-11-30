@@ -10,6 +10,7 @@
 
 ## Требования
 
+- Windows 10 или 11. Ничего дополнительно ставить не нужно.
 - **S.T.A.L.K.E.R. G.A.M.M.A.**, установленная через Mod Organizer, со штатными exe GAMMA (в них есть интерфейс ImGui; без него студия не откроется).
 - Около 3 ГБ свободного места на диске с GAMMA (сам мод — около 1,1 ГБ).
 
@@ -78,6 +79,7 @@ Not affiliated with or endorsed by GSC Game World, the Anomaly team or the G.A.M
 
 ## Requirements
 
+- Windows 10 or 11. Nothing else to install.
 - **S.T.A.L.K.E.R. G.A.M.M.A.** installed with Mod Organizer, with the stock GAMMA exes (they include the ImGui overlay; the studio does not open without it).
 - About 3 GB free on the GAMMA drive (the mod itself is about 1.1 GB).
 
