@@ -6,19 +6,17 @@
 
 [Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.01b-Installer.zip**.
 
-Не связано с GSC Game World, командой Anomaly и командой G.A.M.M.A. и не одобрено ими.
-
 ## Требования
 
 - Windows 10 или 11. Ничего дополнительно ставить не нужно.
-- **S.T.A.L.K.E.R. G.A.M.M.A.**, установленная через Mod Organizer, со штатными exe GAMMA (в них есть интерфейс ImGui; без него студия не откроется).
+- **S.T.A.L.K.E.R. G.A.M.M.A.**, установленная через Mod Organizer, со штатными exe GAMMA. 
 - Около 3 ГБ свободного места на диске с GAMMA (сам мод — около 1,1 ГБ).
 
 ## Установка
 
 1. Распакуйте архив.
 2. Закройте игру и Mod Organizer.
-3. Запустите **«Установить Киностудию.cmd»** (или **«Install Cinema Studio.cmd»** — это тот же установщик). Окно установщика на русском и английском, язык переключается флагами справа вверху.
+3. Запустите **«Установить Киностудию.cmd»** (или **«Install Cinema Studio.cmd»**). Окно установщика на русском и английском, язык переключается флагами справа вверху.
 4. Установщик сам найдёт папку GAMMA (папку с `ModOrganizer.exe`). Если не нашёл или нашёл не ту, укажите её кнопкой «Обзор...».
 5. Нажмите **«Установить»**.
 
@@ -75,12 +73,10 @@ This is a beta (1.01b).
 
 [Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.01b-Installer.zip**.
 
-Not affiliated with or endorsed by GSC Game World, the Anomaly team or the G.A.M.M.A. team.
-
 ## Requirements
 
-- Windows 10 or 11. Nothing else to install.
-- **S.T.A.L.K.E.R. G.A.M.M.A.** installed with Mod Organizer, with the stock GAMMA exes (they include the ImGui overlay; the studio does not open without it).
+- Windows 10 or 11.
+- **S.T.A.L.K.E.R. G.A.M.M.A.** installed with Mod Organizer, with the stock GAMMA exes
 - About 3 GB free on the GAMMA drive (the mod itself is about 1.1 GB).
 
 ## Install
