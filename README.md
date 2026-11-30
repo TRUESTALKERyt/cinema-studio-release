@@ -1,10 +1,10 @@
-# S.T.A.L.K.E.R. Cinema Studio 1.0b
+# S.T.A.L.K.E.R. Cinema Studio 1.01b
 
 **Русский** · [English](#english)
 
 ## Скачать
 
-[Releases → v1.0b](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/tag/v1.0b): файл **CinemaStudio-1.0b-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.01b-Installer.zip**.
 
 Не связано с GSC Game World, командой Anomaly и командой G.A.M.M.A. и не одобрено ими.
 
@@ -18,7 +18,7 @@
 
 1. Распакуйте архив.
 2. Закройте игру и Mod Organizer.
-3. Запустите **«Установить Киностудию.cmd»**.
+3. Запустите **«Установить Киностудию.cmd»** (или **«Install Cinema Studio.cmd»** — это тот же установщик). Окно установщика на русском и английском, язык переключается флагами справа вверху.
 4. Установщик сам найдёт папку GAMMA (папку с `ModOrganizer.exe`). Если не нашёл или нашёл не ту, укажите её кнопкой «Обзор...».
 5. Нажмите **«Установить»**.
 
@@ -69,11 +69,11 @@
 
 Cinema Studio is a filmmaking mod for S.T.A.L.K.E.R. G.A.M.M.A.: shoot films right inside the game. Keyframe timeline, cameras and flythroughs, cameras attached to character and vehicle bones, depth of field, NPCs driven by commands (running, cover, firing, deaths, squads), battles handed to the game's own AI and recorded into takes, vehicles, weather and time of day on keys, emissions, lightning, props, lights and effects.
 
-This is a beta (1.0b).
+This is a beta (1.01b).
 
 ## Download
 
-[Releases → v1.0b](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/tag/v1.0b): **CinemaStudio-1.0b-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.01b-Installer.zip**.
 
 Not affiliated with or endorsed by GSC Game World, the Anomaly team or the G.A.M.M.A. team.
 
@@ -87,9 +87,9 @@ Not affiliated with or endorsed by GSC Game World, the Anomaly team or the G.A.M
 
 1. Unpack the whole package into any folder.
 2. Close the game and Mod Organizer.
-3. Run **«Установить Киностудию.cmd»** (Install Cinema Studio).
-4. The installer finds your GAMMA folder (the one with `ModOrganizer.exe`). If it doesn't, pick it with «Обзор...» (Browse).
-5. Press **«Установить»** (Install).
+3. Run **«Install Cinema Studio.cmd»** (or «Установить Киностудию.cmd» — the same installer). The installer window is in English and Russian; switch with the flags at the top right.
+4. The installer finds your GAMMA folder (the one with `ModOrganizer.exe`). If it doesn't, pick it with «Browse...».
+5. Press **«Install»**.
 
 What the installer does:
 - checks the GAMMA folder, the game exes, free space and the archive (SHA256);
@@ -129,4 +129,4 @@ Scenes are stored in `Anomaly\appdata\cinema`.
 
 ## Uninstall
 
-Run **«Установить Киностудию.cmd»** and press **«Удалить»** (Uninstall). The mod is removed from `GAMMA\mods` and from the mod lists. Your scenes stay unless you tick «при удалении стереть и мои сцены» (also delete my scenes).
+Run **«Install Cinema Studio.cmd»** and press **«Remove»**. The mod is removed from `GAMMA\mods` and from the mod lists. Your scenes stay unless you tick «also erase my scenes on remove».
