@@ -2,6 +2,19 @@
 
 **Русский** · [English](#english)
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=6HtkkE6ZUx4"><img src="images/logo.png" alt="S.T.A.L.K.E.R. Cinema Studio" width="70%"></a>
+</p>
+<p align="center"><a href="https://www.youtube.com/watch?v=6HtkkE6ZUx4"><b>▶ Трейлер на YouTube · Watch the trailer</b></a></p>
+<p align="center">
+  <img src="images/1_mi24_lightning.jpg" alt="Mi-24 and lightning" width="100%">
+</p>
+<p align="center">
+  <img src="images/2_mi24_firing.jpg" alt="Mi-24" width="49%">
+  <img src="images/3_battle_fire.jpg" alt="Battle" width="49%">
+</p>
+<p align="center"><sub>Всё снято в игре в Киностудии · Everything was shot in-game with Cinema Studio</sub></p>
+
 ## Скачать
 
 [Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.02b-Installer.zip**.
@@ -10,6 +23,7 @@
 
 - Windows 10 или 11. 
 - **S.T.A.L.K.E.R. G.A.M.M.A.**, установленная через Mod Organizer, со штатными exe GAMMA. 
+- Рассчитана на **чистую G.A.M.M.A.** — без сторонних модов поверх сборки. С другими модами работа не проверялась.
 - Около 3 ГБ свободного места на диске с GAMMA (сам мод — около 1,1 ГБ).
 
 ## Установка
@@ -85,6 +99,7 @@ This is a beta (1.02b).
 
 - Windows 10 or 11.
 - **S.T.A.L.K.E.R. G.A.M.M.A.** installed with Mod Organizer, with the stock GAMMA exes
+- Made for a **clean G.A.M.M.A.** — no extra mods on top of the modpack. It has not been tested with other mods.
 - About 3 GB free on the GAMMA drive (the mod itself is about 1.1 GB).
 
 ## Install
