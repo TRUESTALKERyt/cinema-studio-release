@@ -22,6 +22,10 @@
 
 [Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.02b-Installer.zip**.
 
+## Руководство
+
+**[Руководство по студии](docs/guide_ru.md)** — все меню, кнопки и клавиши со скриншотами. То же одним файлом: [PDF](docs/CinemaStudio_Guide_RU.pdf).
+
 ## Требования
 
 - Windows 10 или 11. 
@@ -99,6 +103,10 @@ This is a beta (1.02b).
 ## Download
 
 [Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.02b-Installer.zip**.
+
+## User guide
+
+**[Cinema Studio user guide](docs/guide_en.md)** — every menu, button and hotkey with screenshots. The same as one file: [PDF](docs/CinemaStudio_Guide_EN.pdf).
 
 ## Requirements
 
