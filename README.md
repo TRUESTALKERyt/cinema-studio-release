@@ -1,10 +1,10 @@
-# S.T.A.L.K.E.R. Cinema Studio 1.01b
+# S.T.A.L.K.E.R. Cinema Studio 1.02b
 
 **Русский** · [English](#english)
 
 ## Скачать
 
-[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.01b-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.02b-Installer.zip**.
 
 ## Требования
 
@@ -56,6 +56,14 @@
 | Ctrl+B | Запечь сцену |
 | Shift+F1 | Спрятать панели |
 
+## Если что-то сломалось
+
+Лог студии — `Anomaly\appdata\cinema_studio.log`. Он начинается заново при каждом запуске, три прошлых лежат рядом: `cinema_studio.1.log` (предыдущий), `cinema_studio.2.log`, `cinema_studio.3.log`. Если игра вылетела и вы её перезапустили, лог упавшего запуска — `cinema_studio.1.log`.
+
+Вылеты движка пишутся в `Anomaly\appdata\logs\xray_<имя>.log`.
+
+Присылайте эти файлы вместе с описанием, что делали перед сбоем.
+
 ## Удаление
 
 Запустите **«Установить Киностудию.cmd»** и нажмите **«Удалить»**. Мод удаляется из `GAMMA\mods`, строка — из списков модов. Ваши сцены остаются, если не отметить «при удалении стереть и мои сцены».
@@ -67,11 +75,11 @@
 
 Cinema Studio is a filmmaking mod for S.T.A.L.K.E.R. G.A.M.M.A.: shoot films right inside the game. Keyframe timeline, cameras and flythroughs, cameras attached to character and vehicle bones, depth of field, NPCs driven by commands (running, cover, firing, deaths, squads), battles handed to the game's own AI and recorded into takes, vehicles, weather and time of day on keys, emissions, lightning, props, lights and effects.
 
-This is a beta (1.01b).
+This is a beta (1.02b).
 
 ## Download
 
-[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.01b-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.02b-Installer.zip**.
 
 ## Requirements
 
@@ -122,6 +130,14 @@ Scenes are stored in `Anomaly\appdata\cinema`.
 | Ctrl+S | Save the scene |
 | Ctrl+B | Bake the scene |
 | Shift+F1 | Hide the panels |
+
+## If something breaks
+
+The studio log is `Anomaly\appdata\cinema_studio.log`. It starts fresh on every launch; the three previous ones sit next to it: `cinema_studio.1.log` (the last one), `cinema_studio.2.log`, `cinema_studio.3.log`. If the game crashed and you started it again, the crashed run is in `cinema_studio.1.log`.
+
+Engine crashes go to `Anomaly\appdata\logs\xray_<name>.log`.
+
+Send these files together with what you were doing when it broke.
 
 ## Uninstall
 
