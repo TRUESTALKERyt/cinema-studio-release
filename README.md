@@ -1,4 +1,4 @@
-# S.T.A.L.K.E.R. Cinema Studio 1.02b
+# S.T.A.L.K.E.R. Cinema Studio 1.03b
 
 **Русский** · [English](#english)
 
@@ -20,7 +20,7 @@
 
 ## Скачать
 
-[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.02b-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): файл **CinemaStudio-1.03b-Installer.zip**.
 
 ## Руководство
 
@@ -98,11 +98,11 @@
 
 Cinema Studio is a filmmaking mod for S.T.A.L.K.E.R. G.A.M.M.A.: shoot films right inside the game. Keyframe timeline, cameras and flythroughs, cameras attached to character and vehicle bones, depth of field, NPCs driven by commands (running, cover, firing, deaths, squads), battles handed to the game's own AI and recorded into takes, vehicles, weather and time of day on keys, emissions, lightning, props, lights and effects.
 
-This is a beta (1.02b).
+This is a beta (1.03b).
 
 ## Download
 
-[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.02b-Installer.zip**.
+[Releases → latest](https://github.com/TRUESTALKERyt/cinema-studio-release/releases/latest): **CinemaStudio-1.03b-Installer.zip**.
 
 ## User guide
 
